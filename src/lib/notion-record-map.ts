@@ -4,7 +4,7 @@ import type {
     ExtendedRecordMap,
     UserMap,
 } from "notion-types";
-import type { BlockMap } from "notion-types/build/index";
+import type { BlockMap } from "notion-types";
 
 type NotionRecord<T> = {
     role: string;
