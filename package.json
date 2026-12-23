@@ -56,7 +56,7 @@
         "tailwindcss": "^4.3.5",
         "tw-animate-css": "^1.5.0",
         "typescript": "^5.9.2",
-        "vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000",
+        "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001",
         "vite-plus": "1.11.1"
     },
     "engines": {
