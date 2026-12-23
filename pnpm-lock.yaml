@@ -224,8 +224,8 @@ importers:
         specifier: 7.5.1
         version: 7.5.1
       notion-types:
-        specifier: ^7.5.1
-        version: 7.5.1
+        specifier: ^8.0.8
+        version: 8.0.8
       notion-utils:
         specifier: ^7.5.1
         version: 7.5.1
@@ -3307,6 +3307,10 @@ packages:
 
   notion-types@7.5.1:
     resolution: {integrity: sha512-Zabv9HIqjQBeQic+aWlsnpe+R792rvP8vcPfgD/oZkLlg90PkMTeJe+y+xjZnUUoz9kth4/FSEHq79b7PZmutQ==}
+    engines: {node: '>=18'}
+
+  notion-types@8.0.8:
+    resolution: {integrity: sha512-crMgFadWAa1XSOMBAKfgy1eB9RW9e1v7j61lm0/ksalz91tCJwbu1sYbkbjvB1UWjC3jHhuKfwsT4FkUZh8z9w==}
     engines: {node: '>=18'}
 
   notion-utils@7.5.1:
@@ -6828,6 +6832,8 @@ snapshots:
       p-map: 7.0.3
 
   notion-types@7.5.1: {}
+
+  notion-types@8.0.8: {}
 
   notion-utils@7.5.1:
     dependencies:
