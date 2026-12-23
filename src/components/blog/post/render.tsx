@@ -1,5 +1,5 @@
 import "./styles.css";
-import type { ExtendedRecordMap } from "notion-types/build/index";
+import type { ExtendedRecordMap } from "notion-types";
 import { lazy, Suspense } from "react";
 import { NotionRenderer } from "react-notion-x";
 import { Model } from "@/components/organisms/model";
